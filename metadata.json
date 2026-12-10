@@ -1,0 +1,8 @@
+{
+  "name": "Remix AMMA — The Infinite Gift of Love",
+  "description": "An immersive 3D scroll-driven cinematic birthday journey through an enchanted garden, gift avenue, birthday cake, candle wish sequence, portal transition, spiral memory universe, and grand celebration dedicated to Amma.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
